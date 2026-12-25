@@ -6,8 +6,14 @@
 
 ## 入れ方
 
-- Claudeのチャット・スマホのアプリ：`natural-slides-internal.zip`をダウンロードし、設定の「機能」からスキルとしてアップロードする
-- Claude Code：`skills/natural-slides-internal`フォルダを`~/.claude/skills/`にコピーする
+どれか1つでよい。
+
+- 頼んで入れる（Claudeのチャット・スマホのアプリ）：`natural-slides-internal.zip`をチャットに添付して「このスキルを入れて」と送る。Claudeが保存のカードを出すので、そこから保存する
+- 頼んで入れる（Claude Code）：「https://github.com/Naname0109/natural-slides-internal のスキルを入れて」と送る。このリポジトリを開けるGitHubアカウントでサインインしている時に使える
+- 自分で入れる（Claudeのチャット・スマホのアプリ）：`natural-slides-internal.zip`をダウンロードし、設定の「機能」からスキルとしてアップロードする
+- 自分で入れる（Claude Code）：`skills/natural-slides-internal`フォルダを`~/.claude/skills/`にコピーする
+
+このリポジトリは非公開なので、Claudeのチャットとスマホのアプリでは、URLだけを渡して頼む方法は使えない。zipを添付して頼む。
 
 ## 使い方
 
