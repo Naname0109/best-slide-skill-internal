@@ -207,8 +207,6 @@ npx skills add Naname0109/best-slide-skill-internal -g -a claude-code
 
 ## 動作確認の状況
 
-下は公開しているbest-slide-skillで確認した結果です。
-
 | 確認する事 | 状態 |
 |---|---|
 | Claude Codeで読み込み、3つの頼み方で資料を作る | 確認しました（2026年12月25日）。添削と型に移すは、スキルだけを渡した別のエージェント2つに3枚の資料で行わせ、画像で結果を見ました |
