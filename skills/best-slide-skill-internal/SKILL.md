@@ -318,9 +318,9 @@ AIが作るスライドにありがちな「細い線・余白だらけ・均等
 - 画像生成を使うときは、プロンプトの型をそろえて主題だけ入れ替える（「Isometric flat business illustration on a plain white background:［主題。人物はnavy suit］. Clean flat vector style with soft shading, palette of navy, gray, light blue and yellow accents, no text, no logo.」）。一枚に描く場面は1つ。生成した絵は、白い背景を透過して資料の背景になじませる
 - 画像の解像度：資料に置く画像は、スライド上の表示サイズの1.5倍以上の画素数がある原寸を使う（480px角で置くなら720px以上）。生成ツールのプレビューや縮小版（200px角など）を拡大して使わない。拡大した画像は、人の目にはすぐぼやけて見える
 - Canvaの生成画像の原寸：get-generate-image-jobやget-assetsが返すのは200px角のプレビューとメディアIDだけで、原寸は正方形なら2048px角ある。原寸は、画像をCanvaのデザインに置いてPNGで書き出して受け取る。ユーザーに画像を保存してもらったり、ブラウザでダウンロードしたりはしない
-  1. 作業用のデザインを1つ用意する。最初の画像のメディアIDをseparate-image-layersに渡すと、2048px角のデザインができる。題は「best-slide-skill画像書き出し用」にする。1ページ目はレイヤーに分解されて継ぎ目が出るので使わない。資料1本のあいだは同じデザインを使い回す
+  1. 作業用のデザインを1つ用意する。最初の画像のメディアIDをseparate-image-layersに渡すと、2048px角のデザインができる。題は「best-slide-skill-internal画像書き出し用」にする。1ページ目はレイヤーに分解されて継ぎ目が出るので使わない。資料1本のあいだは同じデザインを使い回す
   2. read-designをopen_transactionで開き、画像1枚につき1ページをedit-designのadd_pageで足す（幅・高さ2048、白地）。足したページにinsert_fillで元の画像を置く（top 0、left 0、幅・高さ2048）。縦長・横長の画像は、ページの寸法を画像の比率に合わせる
-  3. 全部の画像を置いてから、1回だけcommitで保存する。作業用のデザインは画像を取り出すためだけに自分で作るものなので、作るときも保存するときもユーザーに断らず、確認も求めない。仕上げの報告で、Canvaに「best-slide-skill画像書き出し用」が残っていて、要らなければ消してよいと一行添える
+  3. 全部の画像を置いてから、1回だけcommitで保存する。作業用のデザインは画像を取り出すためだけに自分で作るものなので、作るときも保存するときもユーザーに断らず、確認も求めない。仕上げの報告で、Canvaに「best-slide-skill-internal画像書き出し用」が残っていて、要らなければ消してよいと一行添える
   4. export-designで、足したページだけをPNG（width 2048）で書き出す。透過の指定は効かないので付けない。返ってきたexport-download.canva.comのURLは数時間で切れるので、すぐ作業環境に取り込む
   5. 取り込んだ画像は、画素数を確かめてから表示サイズの1.5倍以上（1200px角程度）に縮小し、端からつながる白を透過して資料に入れる
   6. 作業環境からexport-download.canva.comにつながらないときは、claude.aiの設定で、コード実行がつながってよいドメインにexport-download.canva.comを足してもらう。一度足せば次からは聞かない。足せない環境でClaude in Chromeが使えるときは、書き出したURLをChromeで開き、JavaScriptで画像をwindow.innerHeightの正方形に広げてから、computerのzoom（region 0,0,高さ,高さ、save_to_disk:true）で保存して使う（1000px角前後になる）。どちらもできなければ、イラストを使えないときの組み方に切り替える
