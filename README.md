@@ -1,8 +1,8 @@
-# natural-slides-internal
+# best-slide-skill-internal
 
 社内用の資料スキル。[yoshitakagiii/natural-slides](https://github.com/yoshitakagiii/natural-slides)（MIT）v1.1.0をもとに、デザインテーマ10個・色の組み合わせ6組・型に移す手順・添削の手順を足した。
 
-このリポジトリは非公開。4番のテーマ（フラットデザイン）は社内でだけ使うので、外には配らない。外に配る時はテーマ9個の[natural-slides](https://github.com/Naname0109/natural-slides)を使う。
+このリポジトリは非公開。4番のテーマ（フラットデザイン）は社内でだけ使うので、外には配らない。外に配る時はテーマ9個の[best-slide-skill](https://github.com/Naname0109/best-slide-skill)を使う。
 
 ![デザインテーマ10個の一覧](examples/themes_all.jpg)
 
@@ -24,10 +24,10 @@
 
 どれか1つでよい。
 
-- 頼んで入れる（Claudeのチャット・スマホのアプリ）：`natural-slides-internal.zip`をチャットに添付して「このスキルを入れて」と送る。Claudeが保存のカードを出すので、そこから保存する
-- 頼んで入れる（Claude Code）：「https://github.com/Naname0109/natural-slides-internal のスキルを入れて」と送る。このリポジトリを開けるGitHubアカウントでサインインしている時に使える
-- 自分で入れる（Claudeのチャット・スマホのアプリ）：`natural-slides-internal.zip`をダウンロードし、設定の「機能」からスキルとしてアップロードする
-- 自分で入れる（Claude Code）：`skills/natural-slides-internal`フォルダを`~/.claude/skills/`にコピーする
+- 頼んで入れる（Claudeのチャット・スマホのアプリ）：`best-slide-skill-internal.zip`をチャットに添付して「このスキルを入れて」と送る。Claudeが保存のカードを出すので、そこから保存する
+- 頼んで入れる（Claude Code）：「https://github.com/Naname0109/best-slide-skill-internal のスキルを入れて」と送る。このリポジトリを開けるGitHubアカウントでサインインしている時に使える
+- 自分で入れる（Claudeのチャット・スマホのアプリ）：`best-slide-skill-internal.zip`をダウンロードし、設定の「機能」からスキルとしてアップロードする
+- 自分で入れる（Claude Code）：`skills/best-slide-skill-internal`フォルダを`~/.claude/skills/`にコピーする
 
 このリポジトリは非公開なので、Claudeのチャットとスマホのアプリでは、URLだけを渡して頼む方法は使えない。zipを添付して頼む。
 
@@ -35,4 +35,4 @@
 
 「この内容を資料にして」「このスキルの型で作り直して」「AIっぽさを消して」「デザインはこのままで良くして」のように頼む。最初に進め方を3つから選ぶ。
 
-バージョンは`skills/natural-slides-internal/SKILL.md`の先頭にある（今は1.1.0+n9）。
+バージョンは`skills/best-slide-skill-internal/SKILL.md`の先頭にある（今は1.1.0+n9）。
