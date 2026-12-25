@@ -1,7 +1,5 @@
 # best-slide-skill-internal
 
-> このリポジトリは非公開で、社内でだけ使う。4番のテーマ（フラットデザイン）は外に配らない。Claudeのチャットとスマホのアプリでは、リンクを渡す方法の代わりに`best-slide-skill-internal.zip`をチャットに添付して「このスキルを入れて」と送る。下の「確認した範囲」は公開しているbest-slide-skillで確認した結果。
-
 > このリポジトリは[yoshitakagiii/natural-slides](https://github.com/yoshitakagiii/natural-slides)（MIT）のv1.1.0をフォークして次の内容を足したもの。元のスキルの決まりはそのまま残している。
 >
 > - デザインテーマ10個（ミニマル・スイス・スタイル・エディトリアル・フラットデザイン・コーポレート・ダークモード・ベントグリッド・ネオブルータリズム・手書き・ノート風・タイポグラフィ主体）。テーマごとに合う配色を持ち、資料1本にテーマは1つ
@@ -214,6 +212,8 @@ npx skills add Naname0109/best-slide-skill-internal -g -a claude-code
 [paste-in.md](paste-in.md)の囲みの中を、AGENTS.md、カスタム指示、ルールの欄のどれかに貼る。3つの頼まれ方の進め方とこのスキルの考え方が入る。図の型、色の組み合わせ、書き出しの組み方、検証の手順は入らないので、スキルを読める所では本体を使う。
 
 ## 確認した範囲
+
+下は公開しているbest-slide-skillで確認した結果。
 
 | 事 | 状態 |
 |---|---|
