@@ -4,6 +4,14 @@
 
 このリポジトリは非公開。4番のテーマ（フラットデザイン）は社内でだけ使うので、外には配らない。外に配る時はテーマ9個の[natural-slides](https://github.com/Naname0109/natural-slides)を使う。
 
+## デザインテーマの見本
+
+作り始めに、番号で選ぶ。
+
+![デザインテーマ1〜6の見本](examples/themes_1.jpg)
+
+![デザインテーマ7〜10の見本](examples/themes_2.jpg)
+
 ## 入れ方
 
 どれか1つでよい。
