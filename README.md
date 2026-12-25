@@ -1,0 +1,16 @@
+# natural-slides-internal
+
+社内用の資料スキル。[yoshitakagiii/natural-slides](https://github.com/yoshitakagiii/natural-slides)（MIT）v1.1.0をもとに、デザインテーマ10個・色の組み合わせ6組・型に移す手順・添削の手順を足した。
+
+このリポジトリは非公開。4番のテーマ（フラットデザイン）は社内でだけ使うので、外には配らない。外に配る時はテーマ9個の[natural-slides](https://github.com/Naname0109/natural-slides)を使う。
+
+## 入れ方
+
+- Claudeのチャット・スマホのアプリ：`natural-slides-internal.zip`をダウンロードし、設定の「機能」からスキルとしてアップロードする
+- Claude Code：`skills/natural-slides-internal`フォルダを`~/.claude/skills/`にコピーする
+
+## 使い方
+
+「この内容を資料にして」「このスキルの型で作り直して」「デザインはこのままで良くして」のように頼む。最初に進め方を3つから選ぶ。
+
+バージョンは`skills/natural-slides-internal/SKILL.md`の先頭にある（今は1.1.0+n9）。
